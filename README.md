@@ -56,7 +56,3 @@ The skill doesn't submit applications. It leaves Date Applied blank for you to f
 ## Adapting it
 
 The defaults suit New Zealand: NZ English, A4 paper, and "Kia ora" and "Ngā mihi" in the cover letter. To use it elsewhere, edit those parts of `SKILL.md`.
-
-## Privacy
-
-Don't commit your master resume, tracker or finished applications to a public repository. They contain personal information, and deleted files stay in the Git history.
